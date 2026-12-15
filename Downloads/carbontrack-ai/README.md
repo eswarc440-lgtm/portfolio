@@ -1,20 +1,54 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Sattva — Carbon Footprint & Sustainability Analytics
 
-# Run and deploy your AI Studio app
+Sattva is an AI-assisted carbon-footprint monitoring and sustainability analytics project concept for individuals and organisations.
 
-This contains everything you need to run your app locally.
+The project metadata describes a platform intended to help users understand emissions and explore ways to reduce their environmental impact. Verify each feature in the current source before treating it as implemented.
 
-View your app in AI Studio: https://ai.studio/apps/a0aff675-7414-40ea-9ade-2443c33b8011
+## Technology
 
-## Run Locally
+- React 19
+- JavaScript / TypeScript project tooling
+- Vite
+- Express
+- Firebase
+- Google GenAI SDK
+- Leaflet
+- Recharts
+- Motion
+- Tailwind CSS
 
-**Prerequisites:**  Node.js
+## Run locally
 
+Prerequisites: Node.js and npm.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+~~~bash
+npm install
+npm run dev
+~~~
+
+Review package.json and .env.example for the exact server and development commands and required environment variables.
+
+## Environment and security
+
+- Configure only the variables required by the current source.
+- Keep Gemini API keys and Firebase credentials out of browser code.
+- Never commit .env files, service-account keys or private credentials.
+- Review Firestore rules before deployment.
+
+## Available scripts
+
+| Command | Purpose |
+|---|---|
+| npm run dev | Start the development server |
+| npm run build | Build the frontend and server bundle |
+| npm run start | Start the built server |
+| npm run lint | Run TypeScript checks |
+| npm run clean | Remove generated build output |
+
+## Sustainability data integrity
+
+Emissions estimates depend on the quality, scope and provenance of activity data and emission factors. Document calculation boundaries, source datasets, units, assumptions and uncertainty. AI-generated recommendations should be clearly separated from measured or calculated emissions.
+
+## Project status
+
+An evolving sustainability analytics project. Publish performance or impact claims only when supported by transparent calculations and reproducible evidence.
