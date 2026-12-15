@@ -1,50 +1,36 @@
 # AI Infrastructure Resilience & Digital Twin Control Room
-An enterprise-grade Digital Twin simulation and AI predictive analytics repository for modeling, monitoring, and mitigating critical utility infrastructure risks.
 
-```
-AI-Infrastructure-Resilience/
-│
-├── frontend/                      # React Dashboard sources
-│   ├── public/
-│   ├── src/                       # Components, Pages & Services
-│   └── package.json
-│
-├── backend/                       # Python FastAPI services
-│   ├── main.py
-│   └── requirements.txt
-│
-├── ai_engine/                     # ML Pipelines (XGBoost, LSTM, Ensembles)
-│   ├── prediction_models/
-│   └── model_training/
-│
-├── digital_twin/                  # Physics simulations & interdependency cascades
-│   └── twin_manager.py
-│
-├── database/                      # PostGIS Schema Definitions
-│   └── schema.sql
-│
-├── deployment/                    # Multi-stage Docker, Compose and K8s configuration
-│   ├── Dockerfile
-│   └── docker-compose.yml
-│
-└── docs/                          # Architecture Workflows & API manuals
-    └── architecture/
-```
+A full-stack project exploring infrastructure monitoring, digital-twin visualisation and AI/ML-assisted risk analysis.
 
-## 🛠️ Technology Stack
-- **Frontend**: React 19, Vite, Tailwind CSS, Lucide icons, Motion (Animate), Recharts
-- **Backend (API)**: FastAPI, Python Uvicorn
-- **AI/ML Forecasting**: XGBoost, PyTorch, Scikit-learn
-- **Datastore / GIS**: PostgreSQL + PostGIS Extension
-- **Cloud Persistence**: Google Cloud Firestore & Firebase Auth
+This directory is a project copy nested inside the portfolio workspace. Review the source, environment files and deployment configuration before treating any listed integration as operational.
 
-## 🚀 Active Control Room
-The running applet provides an interactive full-stack **Control Room and Digital Twin Simulation Hub**.
+## Project areas
 
-It delivers:
-1. **Interactive Topology Map**: Visualizing infrastructure assets, current loads, and coordinates.
-2. **Dynamic Digital Twin Stress Simulator**: Slide to trigger heavy environmental storms/floods and watch real-time power failure cascades propagate onto water systems and cell tower links.
-3. **Multi-Model AI Prediction Panels**: Read real-time risk scores computed by XGBoost and sequential LSTM neural networks.
-4. **Explainable AI (XAI) SHAP Panel**: Explains *why* the AI predicted risk based on soil moisture, age, vibration rates, and winds.
-5. **Ensemble-Triggered Mitigation Command Center**: Dispatches direct recovery procedures and tracks implementation states in real time.
-6. **Compliance Audit Trails**: Stores all events on Firestore to maintain full historical accountability.
+| Area | Purpose |
+|---|---|
+| Frontend | Web dashboard and visualisation |
+| Backend | API services |
+| AI engine | Model and training experiments |
+| Digital twin | Infrastructure simulation modules |
+| Database | Data and geospatial persistence |
+| Deployment | Container and cloud deployment configuration |
+
+## Technology references
+
+The project files reference React, Vite, Tailwind CSS, FastAPI, Python, XGBoost, PyTorch, scikit-learn, PostgreSQL/PostGIS, Firebase and Docker. Verify actual usage in the source and dependency files.
+
+## Run locally
+
+Review package.json, backend dependency files and .env.example first. Install dependencies and start frontend/backend services using the scripts documented in those files. Do not assume a single root command starts every service.
+
+## Deployment configuration
+
+Inspect buildspec.yml, appspec.yml, deployment/ and docs/ before deployment.
+
+## Data and model integrity
+
+Document dataset source, licence, collection date, train/test split and evaluation metrics. Synthetic or demonstration data must be labelled. Model outputs are decision support, not certified engineering assessments.
+
+## Security
+
+Never commit API keys, Firebase service credentials, passwords or production tokens. Use environment variables and a secrets manager.
